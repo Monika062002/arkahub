@@ -1,0 +1,5 @@
+node_modules
+aggregation_report.json
+.vscode
+.DS_Store
+package-lock.json
